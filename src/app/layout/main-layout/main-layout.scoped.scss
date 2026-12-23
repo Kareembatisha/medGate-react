@@ -1,0 +1,54 @@
+.main-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  /* Header */
+  .header {
+    flex: 0 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: center; /* center header container */
+
+    .header-container {
+      width: 100%; /* change this width as needed */
+    }
+  }
+
+  /* Main Content */
+  .page-content {
+    flex: 1 0 auto;
+    display: flex;
+    justify-content: center;
+  .main-container {
+    width: 100%;
+    max-width: none; /* remove restriction */
+   
+  }
+  }
+
+  /* Footer */
+  .footer {
+    flex: 0 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+    .footer-container {
+      width: 100%; /* change this width as needed */
+    }
+  }
+}
+
+.header {
+  transition: height 0.3s ease;
+
+  &.menu-open {
+    height: auto; // allow to expand based on content
+  }
+}
+
+/* Slide-in animations start outside the viewport; do not let them create a horizontal scroll. */
+.page-content {
+  overflow-x: clip;
+}

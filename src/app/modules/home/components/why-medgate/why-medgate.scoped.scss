@@ -1,0 +1,250 @@
+.why-medgate-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 72px 0;
+  gap: 80px;
+  background: #ffffff;
+  width: 100%;
+
+  .container {
+    max-width: 90%;
+    margin: 0 auto;
+
+    .header-section {
+      text-align: center;
+      margin-bottom: 140px;
+
+      .section-title {
+        font-family: "Inter", sans-serif;
+        font-style: normal;
+        font-weight: 600;
+        font-size: 36px;
+        line-height: 40px;
+        text-align: center;
+        letter-spacing: 0.02em;
+        color: #000000;
+        margin-bottom: 20px;
+
+        .text-main {
+          color: #000000;
+        }
+
+        .text-second {
+          color: #004080;
+        }
+      }
+
+      .title-underline {
+        width: 115px;
+        height: 0;
+        border: 3px solid #004080;
+        border-radius: 5px;
+        margin: 0 auto 30px;
+      }
+
+      .section-subtitle {
+        font-family: "Inter", sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 32px;
+        text-align: center;
+        letter-spacing: 0.02em;
+        color: #323232;
+        max-width: 854px;
+        margin: 0 auto;
+      }
+    }
+
+    .cards-container {
+      .card-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        margin-top: 60px;
+
+        .feature-card {
+          width: 330px;
+          margin-bottom: 60px;
+          background: #ffffff;
+          box-shadow: 0px 0px 44px -5px rgba(102, 102, 102, 0.1);
+          border-radius: 25px;
+          border: none;
+          position: relative;
+          overflow: visible;
+
+          // Add hover animation
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+          &:hover {
+            transform: translateY(-10px);
+            box-shadow: 0px 10px 50px -5px rgba(102, 102, 102, 0.2);
+          }
+
+          ::ng-deep .p-card-body {
+            padding: 0;
+          }
+
+          ::ng-deep .p-card-content {
+            padding: 0;
+          }
+
+          .card-content {
+            padding: 80px 35px 30px;
+            position: relative;
+
+            .card-image {
+              height: 220px;
+              width: 220px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              top: -120px;
+              left: 50%;
+              background: #ffffff;
+              margin: 0 auto;
+              margin-top: -140px;
+
+              img {
+                max-height: 100%;
+                max-width: 100%;
+                object-fit: contain;
+                transition: transform 0.3s ease;
+              }
+
+              &:hover img {
+                transform: scale(1.1);
+              }
+            }
+
+            .card-title {
+              font-family: "Inter", sans-serif;
+              font-style: normal;
+              font-weight: 600;
+              font-size: 18px;
+              line-height: 32px;
+              text-align: center;
+              color: #000000;
+              margin-bottom: 16px;
+              margin-top: 20px;
+            }
+
+            .card-description {
+              font-family: "Inter", sans-serif;
+              font-style: normal;
+              font-weight: 500;
+              font-size: 14px;
+              line-height: 28px;
+              letter-spacing: 0.01em;
+              color: #323232;
+              text-align: start;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// Animation customizations
+.animate__animated {
+  animation-duration: 0.8s;
+  animation-fill-mode: both;
+}
+
+// Remove static delay classes since we handle delays programmatically
+.animate__delay-1s,
+.animate__delay-2s {
+  animation-delay: 0s;
+}
+
+// Responsive adjustments
+@media screen and (max-width: 1200px) {
+  .why-medgate-section {
+    .container {
+      .cards-container {
+        .card-row {
+          justify-content: center !important;
+          gap: 30px;
+
+          .feature-card {
+            width: calc(50% - 15px);
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .why-medgate-section {
+    padding: 40px 0;
+    gap: 40px;
+
+    .container {
+      .header-section {
+        margin-bottom: 40px;
+
+        .section-title {
+          font-size: 28px;
+        }
+
+        .section-subtitle {
+          font-size: 16px;
+          line-height: 24px;
+          margin-bottom: 78px;
+        }
+      }
+
+      .cards-container {
+        .card-row {
+          margin-top: 40px;
+
+          .feature-card {
+            width: 100%;
+            margin-bottom: 50px;
+
+            .card-content {
+              padding: 70px 30px 25px;
+
+              .card-image {
+                height: 100px;
+                width: 100px;
+                top: -50px;
+
+                img {
+                  max-height: 70px;
+                  max-width: 70px;
+                }
+              }
+
+              .card-title {
+                font-size: 16px;
+                margin-top: 15px;
+              }
+
+              .card-description {
+                font-size: 13px;
+                line-height: 24px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // Mobile animation adjustments
+  .animate__animated {
+    animation-duration: 0.8s;
+  }
+
+  .animate__delay-1s {
+    animation-delay: 0.5s;
+  }
+
+  .animate__delay-2s {
+    animation-delay: 0.8s;
+  }
+}
